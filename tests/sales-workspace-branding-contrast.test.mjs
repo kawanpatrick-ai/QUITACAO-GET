@@ -65,9 +65,12 @@ test('report hero and PDF enforce explicit high contrast regardless of theme ove
  assert.match(css,/pdf-page:not\(\.pdf-cover\)/);
  assert.match(css,/print-color-adjust/);
 });
-test('the fixed GET blue corporate appearance is applied across the CRM',()=>{
-  const settings=file('app/configuracoes/page.jsx'),layout=file('app/layout.jsx'),css=file('app/corporate-design.css');
-  assert.match(layout,/data-crm-theme="corporate"/);
+test('the Madara dark appearance is the default while the GET brand and accessible contrast remain',()=>{
+  const settings=file('app/configuracoes/page.jsx'),layout=file('app/layout.jsx'),css=file('app/madara-visual-theme.css'),shell=file('components/crm-shell.jsx');
+  assert.match(layout,/data-crm-theme="madara"/);
   assert.doesNotMatch(settings,/CRM_THEMES|Imagem de fundo|Cor primária do texto/);
-  assert.match(css,/--ui-accent:#2c81b7/);
+  assert.match(css,/--ui-accent: #df263f/);
+  assert.match(css,/--ui-ink: #f7f0f3/);
+  assert.match(css,/--ui-muted: #c7b8c0/);
+  assert.match(shell,/get-crm-wordmark\.svg/);
 });
