@@ -11,5 +11,6 @@ test('Madara panorama is used as a real page banner and as a crop in the sidebar
  assert.match(css,/madara-banner\.webp/);
  assert.match(css,/\.app-content::before/);
  assert.match(css,/\.app-sidebar::before/);
- assert.ok(existsSync(new URL('../public/themes/madara-banner.webp',import.meta.url)));
+ assert.ok(existsSync(new URL('../public/themes/madara-banner.svg',import.meta.url)));
+ assert.ok(existsSync(new URL('../public/themes/madara-sidebar.svg',import.meta.url)));
 });

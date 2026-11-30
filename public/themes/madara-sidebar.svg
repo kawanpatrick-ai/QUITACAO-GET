@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 1000" role="img" aria-labelledby="title desc">
+<title id="title">Madara Uchiha — painel lateral</title>
+<desc id="desc">Retrato vertical sombrio de um guerreiro de cabelos longos e armadura vermelha, com lua escarlate e olho Sharingan de três tomoe.</desc>
+<defs>
+ <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#170b15"/><stop offset=".5" stop-color="#09080d"/><stop offset="1" stop-color="#290b17"/></linearGradient>
+ <radialGradient id="moon"><stop stop-color="#ff7077"/><stop offset=".55" stop-color="#c01b33"/><stop offset="1" stop-color="#570b1c"/></radialGradient>
+ <linearGradient id="armor" x2="0" y2="1"><stop stop-color="#b82b40"/><stop offset=".56" stop-color="#621525"/><stop offset="1" stop-color="#200c16"/></linearGradient>
+ <linearGradient id="hair" x2="1" y2="1"><stop stop-color="#302630"/><stop offset=".45" stop-color="#08070d"/><stop offset="1" stop-color="#571728"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="18"/></filter>
+ <pattern id="layers" width="16" height="12" patternUnits="userSpaceOnUse"><path d="M0 2H16M2 8H14" stroke="#f16a78" stroke-opacity=".24" stroke-width="1"/></pattern>
+</defs>
+<rect width="420" height="1000" fill="url(#bg)"/>
+<circle cx="220" cy="170" r="158" fill="#d5203b" opacity=".30" filter="url(#glow)"/>
+<circle cx="220" cy="170" r="124" fill="url(#moon)" stroke="#f36b78" stroke-opacity=".5" stroke-width="4"/>
+<path d="M60 150Q118 80 183 135M247 67Q303 121 349 96M100 243Q193 202 275 260" fill="none" stroke="#5f0c1d" stroke-opacity=".5" stroke-width="12"/>
+<!-- Hair silhouette and face. -->
+<path d="M62 375L8 250L84 306L31 144L124 245L107 58L174 228L224 11L249 222L340 64L310 246L409 174L328 322L388 395L302 438L316 560L222 494L138 587L150 468L45 480Z" fill="url(#hair)" stroke="#5d1a2b" stroke-width="7"/>
+<path d="M123 257Q185 196 267 235Q322 282 295 394L269 482Q216 532 161 476L116 376Z" fill="#c8a49a" stroke="#211018" stroke-width="10"/>
+<path d="M114 278Q150 213 213 221L173 280L120 309ZM260 221Q322 220 340 279L290 307L254 274Z" fill="#0d0a11"/>
+<path d="M151 335Q181 319 203 337M235 336Q262 317 289 332" fill="none" stroke="#40101d" stroke-width="9" stroke-linecap="round"/>
+<path d="M154 343L199 342M240 341L284 340" stroke="#ec304a" stroke-width="12" stroke-linecap="round"/>
+<!-- Three-tomoe Sharingan in the visible eye. -->
+<g transform="translate(176 343) scale(.52)">
+ <circle r="42" fill="#df263f" stroke="#28050d" stroke-width="7"/>
+ <circle r="10" fill="#120309"/>
+ <g fill="#16040a">
+  <path d="M0-37C15-29 18-13 7-5C0 1-12-3-12-13C-5-9 4-13 5-21C6-27 2-34 0-37Z"/>
+  <path d="M0-37C15-29 18-13 7-5C0 1-12-3-12-13C-5-9 4-13 5-21C6-27 2-34 0-37Z" transform="rotate(120)"/>
+  <path d="M0-37C15-29 18-13 7-5C0 1-12-3-12-13C-5-9 4-13 5-21C6-27 2-34 0-37Z" transform="rotate(240)"/>
+ </g>
+</g>
+<path d="M208 399L229 428L203 449" fill="none" stroke="#5d3038" stroke-width="6"/>
+<!-- Red lamellar armor, shoulder guards and dark cloak. -->
+<path d="M160 468L212 506L269 463L330 535L403 725L420 1000H0L17 731L91 547Z" fill="url(#armor)" stroke="#150910" stroke-width="12"/>
+<path d="M160 474L211 525L270 470L303 557L213 637L121 560Z" fill="#3b101d" stroke="#a82940" stroke-width="8"/>
+<path d="M122 550L212 624L303 550M91 630L211 708L329 628" fill="none" stroke="#ef6574" stroke-opacity=".5" stroke-width="7"/>
+<path d="M86 563L19 598L0 743L104 778L159 663ZM333 557L405 604L420 741L317 779L265 658Z" fill="url(#armor)" stroke="#1a0b12" stroke-width="10"/>
+<path d="M85 640L146 665L123 750L36 728ZM338 638L274 666L298 752L385 725Z" fill="url(#layers)" stroke="#dc4358" stroke-opacity=".55" stroke-width="4"/>
+<path d="M43 825Q117 755 194 833T390 812" fill="none" stroke="#f13b55" stroke-opacity=".22" stroke-width="12"/>
+<path d="M0 900Q95 850 170 918T420 897V1000H0Z" fill="#07070b" opacity=".72"/>
+<path d="M18 50Q98 100 57 220M392 50Q320 110 367 230" fill="none" stroke="#d72a43" stroke-opacity=".18" stroke-width="10"/>
+</svg>

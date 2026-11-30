@@ -61,7 +61,7 @@ html[data-crm-theme="madara"] .app-content::before {
   background-image:
     linear-gradient(90deg, rgba(8,7,11,.94) 0%, rgba(8,7,11,.78) 36%, rgba(8,7,11,.20) 100%),
     linear-gradient(180deg, rgba(8,7,11,.03) 0%, rgba(8,7,11,.14) 55%, #09080d 100%),
-    url("/themes/madara-banner.webp");
+    url("/themes/madara-banner.svg");
   background-size: cover, cover, cover;
   background-position: center, center, 66% 38%;
   background-repeat: no-repeat;
@@ -95,7 +95,7 @@ html[data-crm-theme="madara"] .app-sidebar::before {
   inset: 0 !important;
   z-index: 0 !important;
   pointer-events: none !important;
-  background: url("/themes/madara-banner.webp") 78% 42% / auto 100% no-repeat !important;
+  background: url("/themes/madara-sidebar.svg") center 35% / cover no-repeat !important;
   opacity: .31 !important;
 }
 html[data-crm-theme="madara"] .app-sidebar::after {

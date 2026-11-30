@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 480" role="img" aria-labelledby="title desc">
+<title id="title">Madara Uchiha — panorama escarlate</title>
+<desc id="desc">Arte vetorial escura com lua vermelha, armadura samurai, Sharingan de três tomoe e energia Susanoo à direita; área esquerda escura reservada à interface.</desc>
+<defs>
+ <linearGradient id="night" x2="1" y2="1"><stop stop-color="#08070c"/><stop offset=".55" stop-color="#151019"/><stop offset="1" stop-color="#310d19"/></linearGradient>
+ <radialGradient id="moon"><stop stop-color="#ff6a70"/><stop offset=".55" stop-color="#b91d32"/><stop offset="1" stop-color="#4a0b18"/></radialGradient>
+ <linearGradient id="armor" x2="0" y2="1"><stop stop-color="#ad2338"/><stop offset=".48" stop-color="#641323"/><stop offset="1" stop-color="#210d17"/></linearGradient>
+ <linearGradient id="hair" x2="1" y2="1"><stop stop-color="#26212a"/><stop offset=".5" stop-color="#09080d"/><stop offset="1" stop-color="#4a1724"/></linearGradient>
+ <linearGradient id="smoke" x2="0" y2="1"><stop stop-color="#e32c47" stop-opacity=".34"/><stop offset="1" stop-color="#5c1022" stop-opacity="0"/></linearGradient>
+ <filter id="redglow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="12"/></filter>
+ <filter id="soft"><feGaussianBlur stdDeviation="24"/></filter>
+ <pattern id="plates" width="18" height="12" patternUnits="userSpaceOnUse"><path d="M0 1H18M2 7H16" stroke="#e15b68" stroke-opacity=".25" stroke-width="1"/></pattern>
+</defs>
+<rect width="1600" height="480" fill="url(#night)"/>
+<path d="M0 0H980L800 480H0Z" fill="#05060a" opacity=".56"/>
+<g fill="url(#smoke)" opacity=".85">
+ <path d="M780 480Q900 330 1040 400T1300 300T1600 350V480Z"/>
+ <path d="M950 420Q1070 260 1200 330T1460 220T1600 270V480Z"/>
+</g>
+<circle cx="1325" cy="195" r="178" fill="#b71931" opacity=".28" filter="url(#soft)"/>
+<circle cx="1325" cy="195" r="151" fill="url(#moon)" stroke="#f05160" stroke-opacity=".52" stroke-width="4"/>
+<circle cx="1325" cy="195" r="165" fill="none" stroke="#e53a50" stroke-opacity=".35" stroke-width="2"/>
+<path d="M1212 85Q1294 128 1340 90M1414 153Q1360 184 1401 231M1260 265Q1328 227 1378 287" fill="none" stroke="#5d0a1a" stroke-opacity=".42" stroke-width="13"/>
+<path d="M0 400Q250 330 480 410T900 392T1260 415T1600 360V480H0Z" fill="#08070c"/>
+<g opacity=".24" fill="none" stroke="#f23b55" stroke-width="13">
+ <path d="M1450 432Q1320 285 1405 170Q1445 112 1490 66Q1470 152 1540 175Q1600 190 1600 300"/>
+ <path d="M1492 437Q1400 315 1490 250Q1540 218 1574 164Q1565 264 1600 290"/>
+</g>
+<!-- Susanoo: a spectral guardian silhouette behind the warrior. -->
+<g opacity=".30" fill="none" stroke="#c62a43" stroke-linecap="round" stroke-linejoin="round">
+ <path stroke-width="14" d="M1410 435Q1325 340 1355 260L1315 218L1364 228L1390 155L1420 211L1468 170L1455 250Q1518 288 1515 364L1580 430"/>
+ <path stroke-width="8" d="M1374 292L1410 316L1445 287M1391 343L1417 355L1442 339"/>
+</g>
+<!-- Madara's long hair and red samurai armor. -->
+<g transform="translate(1040 24)">
+ <path d="M180 125L82 52L142 113L32 96L125 154L37 175L144 196L68 279L169 236L157 336L217 249L274 345L280 240L368 295L323 204L432 192L336 160L414 85L315 125L315 22L260 102L224 0Z" fill="url(#hair)" stroke="#5e1c2b" stroke-width="5"/>
+ <path d="M179 122Q228 75 289 111Q328 143 306 220L283 286Q235 314 191 274L158 205Z" fill="#c9a59b" stroke="#211018" stroke-width="9"/>
+ <path d="M170 143Q208 103 250 113L222 150L185 162Z" fill="#111018"/>
+ <path d="M267 113Q315 105 334 146L299 162L271 151Z" fill="#111018"/>
+ <path d="M202 178Q222 166 240 177M276 178Q294 165 316 177" fill="none" stroke="#3b101b" stroke-width="7" stroke-linecap="round"/>
+ <path d="M213 184L234 184M282 184L305 184" stroke="#e22c46" stroke-width="8" stroke-linecap="round"/>
+ <g transform="translate(225 184) scale(.25)">
+  <circle r="43" fill="#d8243c" stroke="#25050d" stroke-width="7"/>
+  <circle r="10" fill="#120309"/>
+  <g fill="#14040a"><path d="M0-38C15-30 18-13 7-5C0 1-12-3-12-13C-5-9 4-13 5-21C6-27 2-34 0-38Z"/><path d="M0-38C15-30 18-13 7-5C0 1-12-3-12-13C-5-9 4-13 5-21C6-27 2-34 0-38Z" transform="rotate(120)"/><path d="M0-38C15-30 18-13 7-5C0 1-12-3-12-13C-5-9 4-13 5-21C6-27 2-34 0-38Z" transform="rotate(240)"/></g>
+ </g>
+ <path d="M243 222L257 246L239 258" fill="none" stroke="#57303a" stroke-width="5"/>
+ <path d="M188 274Q233 305 285 277L323 344L376 480H57L105 352Z" fill="url(#armor)" stroke="#170910" stroke-width="10"/>
+ <path d="M102 330L30 356L0 438L100 464L155 376ZM324 328L403 350L465 434L376 469L304 377Z" fill="url(#armor)" stroke="#170910" stroke-width="10"/>
+ <path d="M188 291L232 329L286 291L316 367L232 421L154 365Z" fill="#35101c" stroke="#a72a40" stroke-width="7"/>
+ <path d="M188 299L232 341L286 299M156 365L232 411L312 365" fill="none" stroke="#ef5a68" stroke-opacity=".58" stroke-width="5"/>
+ <path d="M98 369L145 387L125 450L45 435ZM354 366L309 388L331 450L415 425Z" fill="url(#plates)" stroke="#dc4257" stroke-opacity=".55" stroke-width="4"/>
+ <path d="M0 480Q94 408 161 451L215 480M465 480Q365 414 304 455L255 480" fill="none" stroke="#d83750" stroke-opacity=".58" stroke-width="8"/>
+ <path d="M152 60L185 122L160 168L118 135ZM318 49L293 118L335 165L376 120" fill="#09080d" opacity=".8"/>
+</g>
+<g fill="none" stroke="#f04b60" opacity=".24">
+ <path d="M890 430Q985 302 1080 342T1280 328" stroke-width="4"/>
+ <path d="M965 460Q1080 350 1160 389T1390 360" stroke-width="2"/>
+</g>
+<rect width="1600" height="480" fill="url(#night)" opacity=".10"/>
+</svg>
