@@ -11,5 +11,6 @@ import './visual-overrides.css';
 import './brand-auth.css';
 import './theme-accessibility.css';
 import './corporate-design.css';
+import './madara-visual-theme.css';
 export const metadata={title:'Controle de Quitação | GET Assessoria',description:'Plataforma de gestão de clientes, negociações, retornos e processos da GET Assessoria Financeira.'};
-export default function RootLayout({children}){return <html lang="pt-BR" data-crm-theme="corporate"><body>{children}</body></html>}
+export default function RootLayout({children}){return <html lang="pt-BR" data-crm-theme="madara"><body>{children}</body></html>}

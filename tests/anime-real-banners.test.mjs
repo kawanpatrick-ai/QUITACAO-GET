@@ -1,17 +1,20 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {readFileSync} from 'node:fs';
+import {existsSync,readFileSync} from 'node:fs';
 const read=path=>readFileSync(new URL('../'+path,import.meta.url),'utf8');
 
-test('Naruto and Sasuke banner assets are not loaded by the application',()=>{
+test('the GET wordmark stays the company identity while Madara is the visual theme',()=>{
  const layout=read('app/layout.jsx');
- assert.doesNotMatch(layout,/anime-header-banners|anime-immersive|anime-themes/);
- assert.match(layout,/corporate-design\.css/);
+ const shell=read('components/crm-shell.jsx');
+ assert.match(layout,/data-crm-theme="madara"/);
+ assert.match(shell,/get-crm-wordmark\.svg/);
+ assert.match(shell,/get-crm-symbol\.svg/);
+ assert.match(shell,/madara-sharingan\.svg/);
+ assert.ok(existsSync(new URL('../public/themes/madara-sharingan.svg',import.meta.url)));
 });
 
-test('real CRM headers remain live content under the corporate design system',()=>{
- const css=read('app/corporate-design.css');
- assert.match(css,/\.reference-header/);
- assert.match(css,/\.app-content/);
- assert.match(css,/background:var\(--ui-page\)/);
+test('the Sharingan mark is a three-tomoe vector, not a generic spiral',()=>{
+ const svg=read('public/themes/madara-sharingan.svg');
+ assert.equal((svg.match(/class="tomoe"/g)||[]).length,3);
+ assert.match(svg,/<circle cx="60" cy="60" r="10"/);
 });

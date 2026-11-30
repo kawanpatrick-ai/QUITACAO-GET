@@ -1,17 +1,15 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {readFileSync} from 'node:fs';
+import {existsSync,readFileSync} from 'node:fs';
 const read=path=>readFileSync(new URL('../'+path,import.meta.url),'utf8');
 
-test('character panoramas and anime banners are not loaded into the GET CRM',()=>{
+test('Madara panorama is used as a real page banner and as a crop in the sidebar',()=>{
  const layout=read('app/layout.jsx');
- assert.doesNotMatch(layout,/anime-header-banners|anime-immersive|anime-themes/);
- assert.match(layout,/corporate-design\.css/);
-});
-
-test('the corporate shell uses GET-owned brand assets instead of character marks',()=>{
- const shell=read('components/crm-shell.jsx');
- assert.match(shell,/get-crm-symbol\.svg/);
- assert.match(shell,/get-crm-wordmark\.svg/);
- assert.doesNotMatch(shell,/madara|naruto|sasuke|sharingan/i);
+ const css=read('app/madara-visual-theme.css');
+ assert.match(layout,/madara-visual-theme\.css/);
+ assert.match(layout,/data-crm-theme="madara"/);
+ assert.match(css,/madara-banner\.webp/);
+ assert.match(css,/\.app-content::before/);
+ assert.match(css,/\.app-sidebar::before/);
+ assert.ok(existsSync(new URL('../public/themes/madara-banner.webp',import.meta.url)));
 });

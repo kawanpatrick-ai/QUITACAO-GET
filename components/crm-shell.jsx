@@ -69,7 +69,7 @@ export default function CrmShell({active='Visão geral',email='',onNavigate,onSi
      <img className="app-brand-compact" src="/branding/get-crm-symbol.svg" alt="GET" width="64" height="64" decoding="async"/>
      <span className="app-brand-lockup">
       <img className="app-brand-full" src="/branding/get-crm-wordmark.svg" alt="GET Assessoria Financeira" width="340" height="76" decoding="async"/>
-      <small className="app-brand-product">Controle de Quitação</small>
+      <small className="app-brand-product"><img className="app-madara-sharingan" src="/themes/madara-sharingan.svg" alt="" aria-hidden="true" width="17" height="17" decoding="async"/>Controle de Quitação</small>
      </span>
     </a>
    </div>

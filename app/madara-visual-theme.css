@@ -1,0 +1,300 @@
+/* GET CRM — Madara visual layer. Loaded after legacy and corporate styles. */
+html[data-crm-theme="madara"] {
+  color-scheme: dark;
+  --ui-page: #09080d;
+  --ui-surface: rgba(19,16,22,.92);
+  --ui-ink: #f7f0f3;
+  --ui-muted: #c7b8c0;
+  --ui-tertiary: #a997a0;
+  --ui-accent: #df263f;
+  --ui-accent-ink: #fff8f9;
+  --ui-nav: #100a11;
+  --ui-nav-ink: #f7edf0;
+  --ui-border: rgba(244,215,224,.14);
+  --ui-tint: rgba(176,27,48,.19);
+  --ui-tint-ink: #ffe2e7;
+  --ui-warning-bg: rgba(107,68,18,.38);
+  --ui-warning-ink: #ffe2ad;
+  --ui-success-bg: rgba(26,91,57,.38);
+  --ui-success-ink: #cff9dc;
+  --ui-danger-bg: rgba(132,27,45,.40);
+  --ui-danger-ink: #ffd5dc;
+  --ui-neutral-bg: rgba(255,255,255,.08);
+  --ui-neutral-ink: #eee4e8;
+  --crm-accent: #df263f;
+  --crm-accent-deep: #580d1b;
+  --crm-accent-quiet: #f06a7b;
+  --crm-canvas: #09080d;
+  --crm-surface: rgba(19,16,22,.92);
+  --crm-border: rgba(244,215,224,.14);
+  --crm-shadow: 0 14px 36px rgba(0,0,0,.30), 0 2px 10px rgba(0,0,0,.20);
+  --crm-shadow-hover: 0 18px 42px rgba(0,0,0,.42), 0 0 0 1px rgba(231,39,62,.12);
+  --motion-fast: 110ms;
+  --motion-standard: 160ms;
+  --motion-enter: 180ms;
+}
+html[data-crm-theme="madara"],
+html[data-crm-theme="madara"] body {
+  background: var(--ui-page) !important;
+  color: var(--ui-ink) !important;
+}
+html[data-crm-theme="madara"] .app-shell,
+html[data-crm-theme="madara"] .app-content {
+  background: var(--ui-page) !important;
+  color: var(--ui-ink) !important;
+}
+html[data-crm-theme="madara"] .app-content {
+  position: relative;
+  isolation: isolate;
+  min-width: 0;
+}
+/* The panoramic artwork sits behind the actual page content, never replaces it. */
+html[data-crm-theme="madara"] .app-content::before {
+  content: "";
+  position: absolute;
+  z-index: 0;
+  pointer-events: none;
+  top: 57px;
+  left: 0;
+  right: 0;
+  height: 322px;
+  background-image:
+    linear-gradient(90deg, rgba(8,7,11,.94) 0%, rgba(8,7,11,.78) 36%, rgba(8,7,11,.20) 100%),
+    linear-gradient(180deg, rgba(8,7,11,.03) 0%, rgba(8,7,11,.14) 55%, #09080d 100%),
+    url("/themes/madara-banner.webp");
+  background-size: cover, cover, cover;
+  background-position: center, center, 66% 38%;
+  background-repeat: no-repeat;
+}
+html[data-crm-theme="madara"] .app-content > #conteudo,
+html[data-crm-theme="madara"] .app-content .reference-dashboard,
+html[data-crm-theme="madara"] .app-content .task-shell,
+html[data-crm-theme="madara"] .app-content .task-main,
+html[data-crm-theme="madara"] .app-content .report-dashboard,
+html[data-crm-theme="madara"] .app-content .settings-dashboard {
+  position: relative;
+  z-index: 1;
+  background: transparent !important;
+}
+/* True glass sidebar: translucent tint + backdrop blur + a crop of the same artwork. */
+html[data-crm-theme="madara"] .app-sidebar {
+  position: sticky;
+  isolation: isolate;
+  overflow: hidden;
+  background: rgba(12,8,14,.54) !important;
+  color: var(--ui-nav-ink) !important;
+  border-right: 0 !important;
+  box-shadow: 8px 0 34px rgba(0,0,0,.25) !important;
+  -webkit-backdrop-filter: blur(22px) saturate(145%) !important;
+  backdrop-filter: blur(22px) saturate(145%) !important;
+}
+html[data-crm-theme="madara"] .app-sidebar::before {
+  content: "" !important;
+  display: block !important;
+  position: absolute !important;
+  inset: 0 !important;
+  z-index: 0 !important;
+  pointer-events: none !important;
+  background: url("/themes/madara-banner.webp") 78% 42% / auto 100% no-repeat !important;
+  opacity: .31 !important;
+}
+html[data-crm-theme="madara"] .app-sidebar::after {
+  content: "" !important;
+  display: block !important;
+  position: absolute !important;
+  inset: 0 !important;
+  z-index: 0 !important;
+  pointer-events: none !important;
+  background: linear-gradient(180deg, rgba(9,6,12,.42) 0%, rgba(9,6,12,.58) 42%, rgba(9,6,12,.90) 100%) !important;
+}
+html[data-crm-theme="madara"] .app-sidebar > * {
+  position: relative;
+  z-index: 1;
+}
+html[data-crm-theme="madara"] .app-sidebar :is(.app-private,.app-account-email,.app-copyright) {
+  color: #e0d0d7 !important;
+}
+html[data-crm-theme="madara"] .app-sidebar .app-section-name {
+  color: #c7aeb8 !important;
+}
+html[data-crm-theme="madara"] .app-sidebar .app-nav-link {
+  color: #f7edf0 !important;
+  background: transparent !important;
+  border: 0 !important;
+  transition: background-color 120ms ease, color 120ms ease, transform 120ms ease !important;
+}
+html[data-crm-theme="madara"] .app-sidebar .app-nav-link svg {
+  color: #e4c9d1 !important;
+}
+html[data-crm-theme="madara"] .app-sidebar .app-nav-link:hover {
+  color: #fff !important;
+  background: rgba(255,255,255,.10) !important;
+  transform: translateX(2px);
+}
+html[data-crm-theme="madara"] .app-sidebar .app-nav-link.active,
+html[data-crm-theme="madara"] .app-sidebar .app-nav-link[aria-current="page"] {
+  color: #fff !important;
+  background: linear-gradient(100deg, rgba(175,22,47,.82), rgba(81,13,28,.76)) !important;
+  box-shadow: inset 3px 0 #ff6a7b, 0 7px 22px rgba(0,0,0,.18) !important;
+}
+html[data-crm-theme="madara"] .app-sidebar .app-nav-link.active svg,
+html[data-crm-theme="madara"] .app-sidebar .app-nav-link[aria-current="page"] svg {
+  color: #fff !important;
+}
+html[data-crm-theme="madara"] .app-sidebar-toggle,
+html[data-crm-theme="madara"] .app-account-actions :is(a,button) {
+  background: rgba(255,255,255,.09) !important;
+  color: #fff !important;
+  border: 1px solid rgba(255,255,255,.10) !important;
+}
+html[data-crm-theme="madara"] .app-sidebar-toggle:hover,
+html[data-crm-theme="madara"] .app-account-actions :is(a,button):hover {
+  background: rgba(215,36,59,.28) !important;
+  border-color: rgba(255,104,123,.30) !important;
+}
+html[data-crm-theme="madara"] .app-brand-full {
+  filter: drop-shadow(0 2px 9px rgba(232,35,58,.22));
+}
+html[data-crm-theme="madara"] .app-brand-product {
+  display: flex !important;
+  align-items: center;
+  gap: 7px;
+  color: #f4d9df !important;
+  letter-spacing: .06em;
+}
+html[data-crm-theme="madara"] .app-madara-sharingan {
+  display: inline-block;
+  width: 17px;
+  height: 17px;
+  flex: none;
+  border: 0 !important;
+  outline: 0 !important;
+  box-shadow: 0 0 10px rgba(227,31,54,.34) !important;
+}
+/* The upper toolbar becomes a dark glass rail rather than a white strip. */
+html[data-crm-theme="madara"] .reference-top-tools {
+  position: relative;
+  z-index: 5;
+  background: rgba(12,9,14,.70) !important;
+  border-bottom: 1px solid rgba(248,216,225,.12) !important;
+  -webkit-backdrop-filter: blur(18px) saturate(135%) !important;
+  backdrop-filter: blur(18px) saturate(135%) !important;
+}
+html[data-crm-theme="madara"] .reference-top-tools .reference-top-alert,
+html[data-crm-theme="madara"] .reference-top-tools .reference-top-avatar {
+  color: #fff !important;
+}
+html[data-crm-theme="madara"] .reference-top-tools .reference-top-divider {
+  background: rgba(255,255,255,.16) !important;
+}
+html[data-crm-theme="madara"] .reference-top-avatar {
+  border: 1px solid rgba(255,255,255,.18) !important;
+  box-shadow: 0 0 0 3px rgba(224,35,57,.12);
+}
+/* All business content uses dark surfaces and high-contrast semantic text. */
+html[data-crm-theme="madara"] .app-content :is(
+  .reference-panel,.reference-kpi,.reference-client-detail,.reference-activity-card,
+  .reference-related,.reference-activity-grid .reference-panel,.task-board,.task-metric,
+  .settings-panel,.settings-member-row,.settings-appearance-preview,.settings-preview-card,
+  .processes-panel,.processes-source,.processes-entry,.dashboard-chart-card,.report-filters,
+  .report-mini-stats>div,.report-donut>div,.panel,.metric,.dialog-inner,.task-modal
+) {
+  background: var(--ui-surface) !important;
+  color: var(--ui-ink) !important;
+  border-color: var(--ui-border) !important;
+  box-shadow: var(--crm-shadow) !important;
+}
+html[data-crm-theme="madara"] .app-content :is(
+  .reference-primary,.task-button-primary,.btn:not(.ghost),.crm-reopen-button
+) {
+  background: linear-gradient(135deg, #e22a43, #95142b 72%, #5d0d1d) !important;
+  color: #fff8f9 !important;
+  border-color: rgba(255,103,122,.38) !important;
+  box-shadow: 0 7px 20px rgba(169,18,42,.24) !important;
+}
+html[data-crm-theme="madara"] .app-content :is(
+  .reference-outline,.task-button-outline,.task-button-subtle,.btn.ghost,
+  .reference-more,.reference-pager button,.reference-text-button
+) {
+  background: rgba(255,255,255,.055) !important;
+  color: var(--ui-ink) !important;
+  border-color: var(--ui-border) !important;
+}
+html[data-crm-theme="madara"] .app-content :is(input,select,textarea,.input,.reference-search,.task-search,.task-select-wrap) {
+  background: rgba(12,10,15,.82) !important;
+  color: var(--ui-ink) !important;
+  border-color: rgba(239,210,219,.20) !important;
+}
+html[data-crm-theme="madara"] .app-content :is(input,textarea)::placeholder {
+  color: #ad9da5 !important;
+  opacity: 1 !important;
+}
+html[data-crm-theme="madara"] .app-content :is(.reference-table tbody td,.task-item,.task-board-head,.task-list-footer) {
+  border-color: var(--ui-border) !important;
+}
+html[data-crm-theme="madara"] .app-content :is(.reference-table tbody tr:hover td,.task-item:hover,.app-content .panel tbody tr:hover td) {
+  background: rgba(170,25,47,.16) !important;
+}
+html[data-crm-theme="madara"] .app-content .reference-table thead th {
+  background: rgba(111,22,40,.36) !important;
+  color: #f7e7ec !important;
+  border-color: var(--ui-border) !important;
+}
+html[data-crm-theme="madara"] .app-content :is(.reference-header h1,.task-header h1,.reference-panel h2,.reference-panel h3) {
+  text-shadow: 0 1px 18px rgba(0,0,0,.42);
+}
+html[data-crm-theme="madara"] .app-content .reference-overline,
+html[data-crm-theme="madara"] .app-content .task-kicker {
+  color: #ef9aa8 !important;
+}
+html[data-crm-theme="madara"] .app-content :focus-visible,
+html[data-crm-theme="madara"] .app-sidebar :focus-visible {
+  outline: 3px solid #ff7385 !important;
+  outline-offset: 2px !important;
+}
+@supports not ((-webkit-backdrop-filter: blur(1px)) or (backdrop-filter: blur(1px))) {
+  html[data-crm-theme="madara"] .app-sidebar {
+    background: rgba(12,8,14,.94) !important;
+  }
+  html[data-crm-theme="madara"] .reference-top-tools {
+    background: rgba(12,9,14,.96) !important;
+  }
+}
+@media (max-width: 700px) {
+  html[data-crm-theme="madara"] .app-sidebar {
+    background: rgba(12,8,14,.72) !important;
+    -webkit-backdrop-filter: blur(16px) saturate(130%) !important;
+    backdrop-filter: blur(16px) saturate(130%) !important;
+  }
+  html[data-crm-theme="madara"] .app-sidebar::before {
+    background-position: 78% 24% !important;
+    opacity: .22 !important;
+  }
+  html[data-crm-theme="madara"] .app-content::before {
+    top: 0;
+    height: 260px;
+    background-position: center, center, 70% 28%;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html[data-crm-theme="madara"] *,
+  html[data-crm-theme="madara"] *::before,
+  html[data-crm-theme="madara"] *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+@media print {
+  html[data-crm-theme="madara"],
+  html[data-crm-theme="madara"] body,
+  html[data-crm-theme="madara"] .app-content {
+    background: #fff !important;
+    color: #111 !important;
+  }
+  html[data-crm-theme="madara"] .app-content::before,
+  html[data-crm-theme="madara"] .app-sidebar {
+    display: none !important;
+  }
+}
