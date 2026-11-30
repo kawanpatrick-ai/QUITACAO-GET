@@ -3,12 +3,13 @@ import assert from 'node:assert/strict';
 import {existsSync,readFileSync} from 'node:fs';
 const read=path=>readFileSync(new URL('../'+path,import.meta.url),'utf8');
 
-test('Madara panorama is used as a real page banner and as a crop in the sidebar',()=>{
+test('Madara vector artwork is used as the page banner and sidebar portrait',()=>{
  const layout=read('app/layout.jsx');
  const css=read('app/madara-visual-theme.css');
  assert.match(layout,/madara-visual-theme\.css/);
  assert.match(layout,/data-crm-theme="madara"/);
- assert.match(css,/madara-banner\.webp/);
+ assert.match(css,/madara-banner\.svg/);
+ assert.match(css,/madara-sidebar\.svg/);
  assert.match(css,/\.app-content::before/);
  assert.match(css,/\.app-sidebar::before/);
  assert.ok(existsSync(new URL('../public/themes/madara-banner.svg',import.meta.url)));
